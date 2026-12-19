@@ -14,7 +14,7 @@ function App() {
       window.location = `https://www.goodreads.com/list/book/${randomNumber}`
     }
     else {
-      const list = Array.from({ length: 10001 }, (_, i) => i + 20000);
+      const list = Array.from({ length: 10001 }, (_, i) => i + 30000);
       localStorage.setItem('list', JSON.stringify(list))
     } 
   }
